@@ -32,3 +32,4 @@ GITHUB_PAGES=true npm run build
 ## Deploy
 
 Pushes to `main` run `.github/workflows/pages.yml`, which builds the static site and deploys to GitHub Pages.
+
