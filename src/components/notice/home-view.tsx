@@ -1,10 +1,10 @@
 "use client"
 
-import Image from "next/image"
 import { Info } from "lucide-react"
 
 import { ActionButton } from "@/components/notice/action-button"
 import { Screen } from "@/components/notice/screen"
+import { withBasePath } from "@/lib/base-path"
 
 export function HomeView({
   onNewExperience,
@@ -23,13 +23,13 @@ export function HomeView({
         <div className="min-h-6 flex-1" />
 
         <div className="notice-rise flex flex-col items-center gap-3.5 text-center">
-          <Image
-            src="/logo.png"
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={withBasePath("/logo.png")}
             alt=""
             width={120}
             height={120}
             className="h-[120px] w-[120px] object-contain"
-            priority
             aria-hidden
           />
 
